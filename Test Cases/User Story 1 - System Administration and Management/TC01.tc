@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Test case 1: Admin Dashboard Access and Overview Display</description>
+   <name>TC01</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8c65f115-f3dd-41b8-8a88-a007a3e86719</testCaseGuid>
+</TestCaseEntity>
